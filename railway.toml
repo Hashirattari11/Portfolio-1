@@ -1,0 +1,17 @@
+# ================================================================
+#  railway.toml — Railway Build & Deploy Configuration
+#  Place this file in the ROOT of your project
+# ================================================================
+
+[build]
+builder      = "NIXPACKS"
+buildCommand = "pip install -r requirements.txt"
+
+[deploy]
+startCommand          = "uvicorn main:app --host 0.0.0.0 --port $PORT"
+restartPolicyType     = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+[healthcheck]
+path    = "/"
+timeout = 30

@@ -1,0 +1,53 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+build/
+dist/
+*.egg-info/
+
+# ── Virtual environments ────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Environment variables — NEVER COMMIT ───────────────
+.env
+.env.local
+.env.production
+*.env
+
+# ── IDE files ───────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────
+*.log
+logs/
+
+# ── ML model files (use Git LFS for large files) ────────
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+
+# ── Data files ──────────────────────────────────────────
+*.csv
+*.xlsx
+data/
+
+# ── Testing ─────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Node ────────────────────────────────────────────────
+node_modules/
